@@ -1,0 +1,512 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Ethical Web Impact Initiative | Building a More Ethical Internet</title>
+
+  <meta name="description" content="Ethical Web Impact Initiative promotes digital rights, online privacy, informed consent, digital literacy and safer, more inclusive online communities.">
+
+  <meta name="theme-color" content="#102d3a">
+
+  <style>
+    :root {
+      --navy: #102d3a;
+      --green: #16856b;
+      --light: #f3f8f6;
+      --text: #26363d;
+      --muted: #64747a;
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      line-height: 1.7;
+      background: var(--white);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1100px, 90%);
+      margin: auto;
+    }
+
+    header {
+      background: var(--white);
+      border-bottom: 1px solid #e8eeee;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .navbar {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      color: var(--navy);
+      font-size: 19px;
+      font-weight: 800;
+      line-height: 1.2;
+    }
+
+    .brand span {
+      display: block;
+      color: var(--green);
+      font-size: 12px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-top: 5px;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    nav a:hover {
+      color: var(--green);
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #102d3a, #176d62);
+      color: var(--white);
+      padding: 110px 0;
+    }
+
+    .hero-content {
+      max-width: 760px;
+    }
+
+    .eyebrow {
+      color: #a9e5d0;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 13px;
+      font-weight: bold;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(38px, 6vw, 64px);
+      line-height: 1.12;
+      margin-bottom: 24px;
+    }
+
+    .hero p {
+      color: #e0eeeb;
+      font-size: 18px;
+      max-width: 650px;
+      margin-bottom: 32px;
+    }
+
+    .button {
+      display: inline-block;
+      background: #a9e5d0;
+      color: var(--navy);
+      padding: 13px 23px;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+
+    .button:hover {
+      background: var(--white);
+    }
+
+    section {
+      padding: 80px 0;
+    }
+
+    .section-heading {
+      max-width: 700px;
+      margin-bottom: 38px;
+    }
+
+    .section-heading h2 {
+      color: var(--navy);
+      font-size: clamp(28px, 4vw, 40px);
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+    }
+
+    .about {
+      background: var(--light);
+    }
+
+    .focus-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .focus-card {
+      background: var(--white);
+      padding: 28px;
+      border: 1px solid #e5eeea;
+      border-radius: 10px;
+    }
+
+    .focus-card h3 {
+      color: var(--navy);
+      margin-bottom: 12px;
+      font-size: 19px;
+    }
+
+    .focus-card p {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .approach {
+      background: var(--white);
+    }
+
+    .approach-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+    }
+
+    .approach-item {
+      border-top: 4px solid var(--green);
+      padding-top: 20px;
+    }
+
+    .approach-item h3 {
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .early-stage {
+      background: var(--light);
+    }
+
+    .early-stage-box {
+      background: var(--white);
+      border-left: 5px solid var(--green);
+      padding: 28px;
+      border-radius: 6px;
+    }
+
+    .early-stage-box h2 {
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+
+    .contact {
+      background: var(--navy);
+      color: var(--white);
+      text-align: center;
+    }
+
+    .contact h2 {
+      font-size: 36px;
+      margin-bottom: 15px;
+    }
+
+    .contact p {
+      color: #d8e6e2;
+      max-width: 650px;
+      margin: 0 auto 25px;
+    }
+
+    .contact .button {
+      margin-top: 5px;
+    }
+
+    footer {
+      background: #0a2029;
+      color: #d4e0df;
+      padding: 28px 0;
+      text-align: center;
+      font-size: 13px;
+    }
+
+    footer p + p {
+      margin-top: 6px;
+    }
+
+    @media (max-width: 760px) {
+      .navbar {
+        padding: 18px 0;
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      nav {
+        gap: 14px;
+      }
+
+      .hero {
+        padding: 80px 0;
+      }
+
+      .focus-grid,
+      .approach-grid {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 60px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="container navbar">
+      <a href="#home" class="brand">
+        Ethical Web Impact
+        <span>Initiative</span>
+      </a>
+
+      <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#mission">Our Focus</a>
+        <a href="#approach">Our Approach</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <div class="eyebrow">Human rights in the digital age</div>
+
+        <h1>A more ethical internet starts with informed people.</h1>
+
+        <p>
+          We promote digital rights, online privacy, informed consent
+          and safer, more inclusive online communities. We believe
+          everyone deserves to understand and have a voice in how
+          their personal information is used online.
+        </p>
+
+        <a href="#about" class="button">Discover Our Mission</a>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <h2>About Ethical Web Impact Initiative</h2>
+
+          <p>
+            Ethical Web Impact Initiative is a nonprofit organisation
+            committed to promoting and protecting human rights in
+            digital spaces. We work towards an internet where people
+            can participate safely, confidently and with respect for
+            their privacy and dignity.
+          </p>
+
+          <p style="margin-top: 15px;">
+            Through awareness, education and advocacy, our aim is to
+            help individuals and communities better understand the
+            digital environment and make informed decisions online.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="mission">
+      <div class="container">
+        <div class="section-heading">
+          <h2>What We Focus On</h2>
+
+          <p>
+            Our work is guided by the belief that digital participation
+            should be safe, transparent, inclusive and respectful of
+            fundamental rights.
+          </p>
+        </div>
+
+        <div class="focus-grid">
+
+          <article class="focus-card">
+            <h3>Digital Human Rights</h3>
+            <p>
+              Promoting awareness and respect for human rights,
+              dignity and freedom in digital spaces.
+            </p>
+          </article>
+
+          <article class="focus-card">
+            <h3>Online Privacy</h3>
+            <p>
+              Helping people understand how personal information
+              may be collected, processed, stored and shared online.
+            </p>
+          </article>
+
+          <article class="focus-card">
+            <h3>Informed Consent</h3>
+            <p>
+              Encouraging transparent digital practices that allow
+              people to make meaningful choices about their data.
+            </p>
+          </article>
+
+          <article class="focus-card">
+            <h3>Digital Literacy</h3>
+            <p>
+              Supporting knowledge and skills that help individuals
+              navigate online environments responsibly and safely.
+            </p>
+          </article>
+
+          <article class="focus-card">
+            <h3>Inclusive Communities</h3>
+            <p>
+              Encouraging respectful, accessible and welcoming
+              online communities free from harmful practices.
+            </p>
+          </article>
+
+          <article class="focus-card">
+            <h3>Ethical Technology</h3>
+            <p>
+              Raising awareness about transparency, accountability
+              and responsible approaches to digital technology.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="approach" id="approach">
+      <div class="container">
+        <div class="section-heading">
+          <h2>How We Aim to Make a Difference</h2>
+
+          <p>
+            Our developing approach is centred on education,
+            community engagement and advocacy.
+          </p>
+        </div>
+
+        <div class="approach-grid">
+
+          <div class="approach-item">
+            <h3>Inform</h3>
+            <p>
+              Share accessible information that helps people
+              understand digital rights, privacy and online safety.
+            </p>
+          </div>
+
+          <div class="approach-item">
+            <h3>Engage</h3>
+            <p>
+              Encourage conversations and learning that support
+              safer and more respectful online communities.
+            </p>
+          </div>
+
+          <div class="approach-item">
+            <h3>Advocate</h3>
+            <p>
+              Promote transparency, accountability and respect
+              for human rights in digital environments.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="early-stage">
+      <div class="container">
+        <div class="early-stage-box">
+          <h2>Building Towards Our Mission</h2>
+
+          <p>
+            Ethical Web Impact Initiative is at an early stage of
+            development. We are establishing our public information
+            platform and developing the educational and awareness
+            activities through which we intend to advance our mission.
+            We will share updates as initiatives become available.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2>Be Part of a More Ethical Digital World</h2>
+
+        <p>
+          We welcome conversations with individuals and organisations
+          interested in digital rights, online privacy, informed consent
+          and responsible technology.
+        </p>
+
+        <!-- Replace the placeholder email below with your real email. -->
+        <a
+          class="button"
+          href="mailto:ethicalwebimpact2016@gmail.com
+"
+        >
+          Contact Us
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>
+        &copy; <span id="year"></span>
+        Ethical Web Impact initiative. All rights reserved.
+      </p>
+
+      <p>Promoting human rights, privacy and dignity in digital spaces.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>
