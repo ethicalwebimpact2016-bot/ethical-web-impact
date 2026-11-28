@@ -1,104 +1,100 @@
 
 <!DOCTYPE html>
-<html lang="en"><link rel="icon" type="image/svg+xml" href="favicon.svg">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About Us | Ethical Web Impact Initiative</title>
-  <meta name="description" content="Learn about Ethical Web Impact Initiative, our mission, vision and commitment to human rights in digital spaces.">
+  <meta name="description" content="Learn about Ethical Web Impact initiative, our mission, vision and commitment to digital rights.">
+  <title>About Us | Ethical Web Impact</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
   <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    * { box-sizing: border-box; }
 
     body {
-      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      font-family: Arial, sans-serif;
       line-height: 1.7;
-      color: #26363d;
-    }
-
-    .container {
-      width: min(1000px, 90%);
-      margin: auto;
+      color: #263238;
+      background: #f7f9fb;
     }
 
     header {
-      padding: 22px 0;
+      background: white;
+      padding: 20px 8%;
       border-bottom: 1px solid #e8eeee;
     }
 
-    .brand {
-      color: #102d3a;
-      font-size: 20px;
-      font-weight: bold;
-      text-decoration: none;
+    .logo {
+      width: 260px;
+      max-width: 100%;
+      height: auto;
+      display: block;
     }
 
     nav {
-      margin-top: 15px;
       display: flex;
       flex-wrap: wrap;
-      gap: 20px;
+      gap: 22px;
+      margin-top: 18px;
     }
 
     nav a {
-      color: #16856b;
+      color: #123b35;
       text-decoration: none;
+      font-size: 14px;
       font-weight: bold;
     }
 
+    nav a:hover { color: #48a868; }
+
     .hero {
-      background: linear-gradient(135deg, #102d3a, #176d62);
-      color: white;
-      padding: 75px 0;
+      background: #e6f1ed;
+      padding: 65px 8%;
+      text-align: center;
     }
 
     .hero h1 {
-      font-size: clamp(34px, 5vw, 48px);
-      margin-bottom: 15px;
+      color: #123b35;
+      font-size: 36px;
+      margin-top: 0;
     }
 
     .hero p {
-      max-width: 700px;
-      color: #e0eeeb;
+      max-width: 750px;
+      margin: auto;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 45px auto;
+      padding: 0 22px;
     }
 
     section {
-      padding: 55px 0;
+      background: white;
+      padding: 28px;
+      margin-bottom: 22px;
+      border-radius: 9px;
+      border: 1px solid #e8eeee;
     }
 
-    h2 {
-      color: #102d3a;
-      margin-bottom: 15px;
-      font-size: 29px;
-    }
-
-    section p {
-      margin-bottom: 16px;
-    }
-
-    .highlight {
-      background: #f3f8f6;
-      padding: 30px;
-      border-left: 5px solid #16856b;
-      border-radius: 5px;
-    }
+    h2 { color: #123b35; }
 
     footer {
-      background: #0a2029;
+      background: #123b35;
       color: white;
       text-align: center;
-      padding: 25px 0;
-      font-size: 13px;
+      padding: 25px;
+      margin-top: 50px;
     }
 
+    footer a { color: white; }
+
     @media (max-width: 600px) {
-      nav {
-        gap: 12px;
-      }
+      header { padding: 20px; }
+      .hero h1 { font-size: 28px; }
+      nav { gap: 14px; }
     }
   </style>
 </head>
@@ -106,124 +102,109 @@
 <body>
 
 <header>
-  <div class="container">
-    <a href="index.html" class="brand">
-      Ethical Web Impact Initiative
-    </a>
+  <a href="index.html" aria-label="Ethical Web Impact Home">
+    <img src="logo.svg" alt="Ethical Web Impact" class="logo">
+  </a>
 
-    <nav aria-label="Main navigation">
-  <a href="index.html">Home</a>
-  <a href="about.html">About Us</a>
-  <a href="index.html#mission">Our Mission</a>
-  <a href="resources.html">Resources</a>
-  <a href="contact.html">Contact</a>
-  <a href="privacy.html">Privacy Policy</a>
-    </nav>
-  </div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="index.html#mission">Our Mission</a>
+    <a href="resources.html">Resources</a>
+    <a href="contact.html">Contact</a>
+    <a href="privacy.html">Privacy Policy</a>
+  </nav>
 </header>
+
+<section class="hero">
+  <h1>About Ethical Web Impact</h1>
+  <p>
+    Promoting human rights, privacy, dignity and responsibility
+    in an increasingly connected digital world.
+  </p>
+</section>
 
 <main>
 
-  <div class="hero">
-    <div class="container">
-      <h1>About Us</h1>
-
-      <p>
-        Promoting human rights, privacy, dignity and informed
-        participation in digital spaces.
-      </p>
-    </div>
-  </div>
-
   <section>
-    <div class="container">
-      <h2>Who We Are</h2>
-
-      <p>
-        Ethical Web Impact Initiative is a nonprofit organisation
-        committed to promoting and protecting human rights in
-        digital spaces.
-      </p>
-
-      <p>
-        We believe the internet should be a place where people
-        can participate safely, access information, express
-        themselves and make informed decisions without
-        unnecessary interference with their privacy or dignity.
-      </p>
-
-      <p>
-        We are particularly concerned with helping individuals
-        understand how digital platforms collect, process and
-        share personal information, and why transparency and
-        meaningful consent matter.
-      </p>
-    </div>
-  </section>
-
-  <section style="background:#f3f8f6;">
-    <div class="container">
-      <h2>Our Mission</h2>
-
-      <p>
-        To promote and protect human rights in digital spaces
-        by advancing digital literacy, privacy awareness,
-        transparency, accountability and informed consent.
-        We seek to help individuals understand how their
-        personal information is collected, processed and
-        shared, while encouraging safe, inclusive and
-        respectful online communities.
-      </p>
-    </div>
+    <h2>Who We Are</h2>
+    <p>
+      Ethical Web Impact initiative is an organisation established
+      to promote and protect human rights in digital spaces.
+      We believe that everyone deserves a safer, more inclusive
+      and respectful experience online.
+    </p>
+    <p>
+      We are at an early stage of development, building our
+      educational resources, organisational capacity and future
+      initiatives.
+    </p>
   </section>
 
   <section>
-    <div class="container">
-      <h2>Our Vision</h2>
-
-      <p>
-        A safer, more transparent, inclusive and ethical
-        digital world where human rights, privacy and
-        dignity are respected, and everyone can participate
-        confidently and meaningfully.
-      </p>
-    </div>
+    <h2>Our Mission</h2>
+    <p>
+      Our mission is to promote ethical digital practices and
+      protect human rights online through digital literacy,
+      privacy awareness, transparency, accountability and
+      respect for informed consent.
+    </p>
   </section>
 
   <section>
-    <div class="container highlight">
-      <h2>Our Current Stage</h2>
+    <h2>Our Vision</h2>
+    <p>
+      We envision a safer, transparent and inclusive digital
+      world where human rights, privacy and human dignity
+      are respected and protected.
+    </p>
+  </section>
 
-      <p>
-        Ethical Web Impact Initiative is at an early stage
-        of development. We are establishing our public
-        information platform and developing the educational,
-        awareness and advocacy activities through which
-        we intend to advance our mission.
-      </p>
+  <section>
+    <h2>Our Areas of Focus</h2>
+    <ul>
+      <li>Digital rights and online human rights awareness.</li>
+      <li>Privacy and personal data protection education.</li>
+      <li>Digital literacy and responsible technology use.</li>
+      <li>Transparency and accountability in digital spaces.</li>
+      <li>Informed consent and respectful online practices.</li>
+      <li>Safer and more inclusive online communities.</li>
+    </ul>
+  </section>
 
-      <p>
-        We will publish updates about our activities and
-        initiatives as they become available.
-      </p>
-    </div>
+  <section>
+    <h2>Our Current Stage</h2>
+    <p>
+      Ethical Web Impact initiative is currently developing
+      its organisational resources and educational activities.
+      Our programmes and initiatives are being planned and
+      developed. We will share information about them as
+      they become established.
+    </p>
+  </section>
+
+  <section>
+    <h2>Contact Us</h2>
+    <p>
+      For enquiries about our organisation and its mission,
+      contact us at:
+    </p>
+    <p>
+      <a href="mailto:ethicalwebimpact2016@gmail.com">
+        ethicalwebimpact2016@gmail.com
+      </a>
+    </p>
   </section>
 
 </main>
 
 <footer>
-  <div class="container">
-    <p>
-      &copy; <span id="year"></span>
-      Ethical Web Impact initiative. All rights reserved.
-    </p>
-  </div>
+  <p>© 2026 Ethical Web Impact initiative. All rights reserved.</p>
+  <p>
+    <a href="privacy.html">Privacy Policy</a> |
+    <a href="contact.html">Contact Us</a>
+  </p>
 </footer>
-
-<script>
-  document.getElementById("year").textContent =
-    new Date().getFullYear();
-</script>
 
 </body>
 </html>
