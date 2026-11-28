@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 150">
+  <g transform="translate(8,10)">
+    <circle cx="65" cy="65" r="53" fill="#123B35"/>
+    <circle cx="65" cy="65" r="39" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+    <path d="M26 65 H104 M65 26 C43 43 43 87 65 104 M65 26 C87 43 87 87 65 104"
+          fill="none" stroke="#FFFFFF" stroke-width="2.5"/>
+    <path d="M65 9 A56 56 0 0 1 121 65"
+          fill="none" stroke="#48A868" stroke-width="7" stroke-linecap="round"/>
+    <path d="M92 78 L116 69 L140 78 V99 C140 118 127 131 116 137 C105 131 92 118 92 99 Z"
+          fill="#48A868" stroke="#FFFFFF" stroke-width="3"/>
+    <rect x="106" y="91" width="20" height="17" rx="3" fill="#FFFFFF"/>
+    <path d="M111 91 V85 A5 5 0 0 1 121 85 V91"
+          fill="none" stroke="#FFFFFF" stroke-width="3"/>
+  </g>
+
+  <text x="175" y="67" font-family="Arial, sans-serif"
+        font-size="39" font-weight="700" fill="#123B35">
+    Ethical Web
+  </text>
+
+  <text x="175" y="108" font-family="Arial, sans-serif"
+        font-size="39" font-weight="700" fill="#48A868">
+    Impact
+  </text>
+
+  <text x="178" y="132" font-family="Arial, sans-serif"
+        font-size="13" letter-spacing="3" fill="#123B35">
+    DIGITAL RIGHTS • DIGITAL DIGNITY
+  </text>
+</svg>
