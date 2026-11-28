@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<html lang="en"><link rel="icon" type="image/svg+xml" href="favicon.svg">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Explore digital rights, online privacy, data protection and internet safety resources from Ethical Web Impact.">
   <title>Digital Rights Resources | Ethical Web Impact</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
   <style>
     * {
@@ -25,10 +26,19 @@
       padding: 20px 8%;
     }
 
-    header a {
-      color: white;
+    header > a {
+      display: inline-block;
       text-decoration: none;
-      font-weight: bold;
+    }
+
+    .logo {
+      width: 260px;
+      max-width: 100%;
+      height: auto;
+      display: block;
+      background: white;
+      padding: 8px 12px;
+      border-radius: 8px;
     }
 
     nav {
@@ -133,7 +143,9 @@
 <body>
 
   <header>
-    <a href="index.html">Ethical Web Impact</a>
+    <a href="index.html" aria-label="Ethical Web Impact Home">
+      <img src="logo.svg" alt="Ethical Web Impact" class="logo">
+    </a>
 
     <nav>
       <a href="index.html">Home</a>
