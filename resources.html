@@ -4,8 +4,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Explore digital rights, online privacy, data protection and internet safety resources from Ethical Web Impact.">
+
+  <meta name="description" content="Explore educational information about digital privacy, personal data protection, online safety, digital human rights, informed consent and responsible technology from Ethical Web Impact.">
+
   <title>Digital Rights Resources | Ethical Web Impact</title>
+
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
   <style>
@@ -88,7 +91,7 @@
 
     .resources {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
       gap: 22px;
     }
 
@@ -104,6 +107,26 @@
       font-size: 21px;
     }
 
+    .resource-card h3 {
+      color: #123b35;
+      font-size: 16px;
+      margin-top: 20px;
+      margin-bottom: 8px;
+    }
+
+    .resource-card ul {
+      padding-left: 20px;
+      margin: 12px 0;
+    }
+
+    .resource-card li {
+      margin-bottom: 8px;
+    }
+
+    .resource-card p {
+      margin-bottom: 12px;
+    }
+
     .resource-card a {
       color: #087f68;
       font-weight: bold;
@@ -114,11 +137,34 @@
       text-decoration: underline;
     }
 
+    .resource-link {
+      display: inline-block;
+      margin-top: 12px;
+    }
+
     .notice {
       background: #fff8e8;
       padding: 22px;
       border-left: 4px solid #c28a24;
       margin-top: 35px;
+    }
+
+    .next-steps {
+      background: white;
+      padding: 28px;
+      border: 1px solid #e1e8e5;
+      border-radius: 10px;
+      margin-top: 35px;
+    }
+
+    .next-steps h2 {
+      color: #123b35;
+      margin-top: 0;
+    }
+
+    .next-steps a {
+      color: #087f68;
+      font-weight: bold;
     }
 
     footer {
@@ -137,6 +183,10 @@
       .hero h1 {
         font-size: 28px;
       }
+
+      .resources {
+        grid-template-columns: 1fr;
+      }
     }
   </style>
 </head>
@@ -148,14 +198,15 @@
       <img src="logo.svg" alt="Ethical Web Impact" class="logo">
     </a>
 
-    <nav>
-     <a href="index.html">Home</a>
-  <a href="about.html">About Us</a>
-  <a href="index.html#mission">Our Mission</a>
-  <a href="resources.html">Resources</a>
-  <a href="blog.html">Blog and Articles</a>
-  <a href="contact.html">Contact</a>
-  <a href="privacy.html">Privacy Policy</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="index.html#mission">Our Mission</a>
+      <a href="resources.html">Resources</a>
+      <a href="blog.html">Blog and Articles</a>
+      <a href="transparency.html">Transparency</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy.html">Privacy Policy</a>
     </nav>
   </header>
 
@@ -163,8 +214,11 @@
     <h1>Digital Rights Resources</h1>
     <p>
       Knowledge is an important part of protecting our rights online.
-      Explore introductory information about digital privacy,
-      online safety, data protection and responsible technology.
+      Explore educational information about digital privacy,
+      personal data protection, online safety, human rights and
+      responsible technology. These resources introduce important
+      concepts and encourage more informed participation in the
+      digital world.
     </p>
   </section>
 
@@ -173,75 +227,295 @@
     <section class="intro">
       <h2>Understand Your Digital Rights</h2>
       <p>
-        These topics are part of our commitment to promoting a safer,
-        more transparent and inclusive digital environment.
+        Digital technologies influence how people communicate,
+        access information, work and participate in society.
+        Understanding the rights and responsibilities connected
+        with these technologies can help individuals make more
+        informed decisions and recognise practices that may affect
+        their privacy, dignity and freedom.
+      </p>
+      <p style="margin-top: 15px;">
+        The following topics introduce important areas of digital
+        rights and responsible technology. They are intended to
+        support awareness, learning and further exploration.
       </p>
     </section>
 
     <section class="resources">
 
       <article class="resource-card">
-        <h2>Digital Privacy</h2>
+        <h2>1. Digital Privacy</h2>
+
         <p>
-          Learn why personal information matters and how to make
-          more informed decisions about sharing information online.
+          Digital privacy concerns how information about individuals
+          is collected, accessed, used and shared through websites,
+          applications, online platforms and other digital services.
+          Personal information can include names, email addresses,
+          phone numbers, photographs, location information and
+          online activity.
         </p>
-        <a href="contact.html">Ask us about this topic →</a>
+
+        <h3>Why Digital Privacy Matters</h3>
+
+        <p>
+          Information shared online may be stored, analysed or
+          transferred between different organisations and services.
+          People should be able to understand what information is
+          being collected and why it is needed. Respect for privacy
+          helps protect personal dignity, autonomy and individual
+          choice.
+        </p>
+
+        <h3>Practical Privacy Measures</h3>
+
+        <ul>
+          <li>Review the privacy settings of websites and applications.</li>
+          <li>Limit the personal information shared publicly online.</li>
+          <li>Check application permissions before granting access to contacts, location or other information.</li>
+          <li>Read privacy notices to understand how information may be used.</li>
+          <li>Use secure connections when accessing sensitive accounts.</li>
+        </ul>
+
+        <a href="article-data-privacy.html" class="resource-link">
+          Read our article on data privacy →
+        </a>
       </article>
 
       <article class="resource-card">
-        <h2>Data Protection</h2>
+        <h2>2. Data Protection</h2>
+
         <p>
-          Understand the importance of responsible collection,
-          processing, storage and sharing of personal information.
+          Data protection refers to the principles, practices and
+          safeguards used to protect personal information throughout
+          its lifecycle. This includes how information is collected,
+          processed, stored, accessed, transferred and eventually
+          deleted.
         </p>
-        <a href="contact.html">Ask us about this topic →</a>
+
+        <h3>Responsible Data Handling</h3>
+
+        <p>
+          Organisations that handle personal information should
+          consider whether they have a legitimate reason to collect
+          it, whether the information is necessary for that purpose,
+          and how it will be protected against unauthorised access,
+          loss or misuse.
+        </p>
+
+        <h3>Important Data Protection Principles</h3>
+
+        <ul>
+          <li>Collect information for clear and specified purposes.</li>
+          <li>Avoid collecting information that is unnecessary.</li>
+          <li>Keep personal information accurate and appropriately updated.</li>
+          <li>Apply suitable safeguards to protect stored information.</li>
+          <li>Retain personal information only for appropriate periods.</li>
+          <li>Explain relevant data practices clearly to individuals.</li>
+        </ul>
+
+        <p>
+          Understanding these principles helps people ask informed
+          questions about how organisations handle their personal
+          information.
+        </p>
       </article>
 
       <article class="resource-card">
-        <h2>Online Safety</h2>
+        <h2>3. Online Safety</h2>
+
         <p>
-          Explore practical ways to recognise online risks,
-          protect accounts and make safer choices on the internet.
+          Online safety involves recognising digital risks and
+          developing habits that help protect personal information,
+          accounts, devices and online interactions. Common risks
+          include phishing, fraudulent messages, impersonation,
+          malicious links and unauthorised account access.
         </p>
-        <a href="contact.html">Ask us about this topic →</a>
+
+        <h3>Recognising Common Online Risks</h3>
+
+        <p>
+          Phishing messages may imitate trusted organisations or
+          individuals to persuade people to reveal passwords,
+          financial information or other sensitive details.
+          Suspicious links and unexpected attachments can also
+          expose users to security threats.
+        </p>
+
+        <h3>Practical Online Safety Habits</h3>
+
+        <ul>
+          <li>Use strong, unique passwords for important accounts.</li>
+          <li>Enable multi-factor authentication where available.</li>
+          <li>Avoid opening unexpected links or attachments.</li>
+          <li>Check website addresses before entering sensitive information.</li>
+          <li>Keep devices, browsers and applications updated.</li>
+          <li>Review account activity and report suspicious access.</li>
+        </ul>
+
+        <p>
+          Online safety is an ongoing responsibility that involves
+          awareness, careful decisions and appropriate security
+          practices.
+        </p>
+
+        <a href="article-online-safety.html" class="resource-link">
+          Read our online safety guide →
+        </a>
       </article>
 
       <article class="resource-card">
-        <h2>Digital Human Rights</h2>
+        <h2>4. Digital Human Rights</h2>
+
         <p>
-          Discover how fundamental human rights relate to internet
-          access, freedom of expression, privacy and digital inclusion.
+          Human rights remain relevant in digital environments.
+          The internet provides opportunities for communication,
+          learning, participation and access to information, but
+          digital spaces can also present challenges to privacy,
+          equality, freedom of expression and personal dignity.
         </p>
-        <a href="contact.html">Ask us about this topic →</a>
+
+        <h3>Human Rights in Digital Spaces</h3>
+
+        <p>
+          Digital participation should respect the fundamental
+          rights and freedoms of individuals. People should be able
+          to access information, express themselves lawfully,
+          communicate and participate in online communities without
+          unfair discrimination or unnecessary interference with
+          their rights.
+        </p>
+
+        <h3>Important Areas of Digital Rights</h3>
+
+        <ul>
+          <li>Respect for privacy and personal information.</li>
+          <li>Freedom of expression and access to information.</li>
+          <li>Digital accessibility and inclusion.</li>
+          <li>Equal treatment and protection against discrimination.</li>
+          <li>Respect for dignity in online interactions.</li>
+        </ul>
+
+        <p>
+          Understanding digital human rights encourages individuals,
+          organisations and technology providers to consider the
+          wider effects of their actions in online environments.
+        </p>
+
+        <a href="article-digital-rights.html" class="resource-link">
+          Read our digital rights article →
+        </a>
       </article>
 
       <article class="resource-card">
-        <h2>Informed Consent</h2>
+        <h2>5. Informed Consent</h2>
+
         <p>
-          Learn why people should understand how their information
-          will be used before agreeing to its collection or processing.
+          Informed consent means that individuals receive sufficient
+          and understandable information to make a meaningful
+          decision before agreeing to an action involving them or
+          their personal information.
         </p>
-        <a href="contact.html">Ask us about this topic →</a>
+
+        <h3>Consent in Digital Environments</h3>
+
+        <p>
+          Websites and applications may request permission to
+          collect personal information, use cookies, access device
+          features or share information with other services.
+          A meaningful decision requires people to understand
+          what they are agreeing to and the relevant consequences.
+        </p>
+
+        <h3>Questions to Consider Before Agreeing</h3>
+
+        <ul>
+          <li>What information is being requested?</li>
+          <li>Why is the information needed?</li>
+          <li>How will the information be used?</li>
+          <li>Will the information be shared with other organisations?</li>
+          <li>Can permission be withdrawn or changed later?</li>
+        </ul>
+
+        <p>
+          Consent should not be obtained through misleading
+          explanations, confusing interfaces or deceptive practices.
+          Clear information and genuine choices are important
+          elements of respectful digital interactions.
+        </p>
       </article>
 
       <article class="resource-card">
-        <h2>Responsible Technology</h2>
+        <h2>6. Responsible Technology</h2>
+
         <p>
-          Explore transparency, accountability and ethical practices
-          in the design and use of digital technologies.
+          Responsible technology involves considering the social,
+          ethical and human consequences of developing and using
+          digital systems. Technology should be designed and used
+          in ways that respect people's rights, protect their
+          interests and support fair participation.
         </p>
-        <a href="contact.html">Ask us about this topic →</a>
+
+        <h3>Transparency and Accountability</h3>
+
+        <p>
+          People should be able to understand important aspects
+          of how digital services operate, particularly when
+          technology influences decisions about individuals.
+          Organisations and technology providers should consider
+          the consequences of their practices and take appropriate
+          responsibility for them.
+        </p>
+
+        <h3>Elements of Responsible Technology</h3>
+
+        <ul>
+          <li>Transparency about how digital services operate.</li>
+          <li>Accountability for decisions and practices.</li>
+          <li>Consideration of fairness and accessibility.</li>
+          <li>Protection of personal information and privacy.</li>
+          <li>Awareness of potential harm and unintended consequences.</li>
+        </ul>
+
+        <p>
+          Encouraging responsible technology practices helps
+          promote digital environments that are more inclusive,
+          trustworthy and respectful of human dignity.
+        </p>
       </article>
 
     </section>
 
+    <section class="next-steps">
+      <h2>Continue Learning</h2>
+
+      <p>
+        Exploring digital rights is an ongoing learning process.
+        Our articles provide additional introductory information
+        on subjects such as digital human rights, personal data
+        protection and online safety.
+      </p>
+
+      <p style="margin-top: 15px;">
+        <a href="blog.html">Explore our blog and educational articles →</a>
+      </p>
+
+      <p style="margin-top: 12px;">
+        If you have questions about our areas of focus or would like
+        to make an enquiry, you can also
+        <a href="contact.html">contact Ethical Web Impact</a>.
+      </p>
+    </section>
+
     <section class="notice">
       <h2>Our Resources Are Growing</h2>
+
       <p>
         ETHICAL WEB IMPACT DEVELOPMENT INITIATIVE is developing educational
         resources and articles on digital rights and responsible
-        technology. More materials will be added as they are prepared.
+        technology. This page introduces key subjects within our
+        mission, while additional materials and awareness activities
+        are being developed. More resources will be added as they
+        are prepared and made available.
       </p>
     </section>
 
