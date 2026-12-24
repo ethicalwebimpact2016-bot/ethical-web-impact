@@ -134,6 +134,27 @@
       background: var(--white);
     }
 
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .button-secondary {
+      display: inline-block;
+      background: transparent;
+      color: var(--white);
+      border: 1px solid #a9e5d0;
+      padding: 12px 23px;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+
+    .button-secondary:hover {
+      background: rgba(255, 255, 255, 0.12);
+    }
+
     section {
       padding: 80px 0;
     }
@@ -180,6 +201,50 @@
     .focus-card p {
       color: var(--muted);
       font-size: 15px;
+    }
+
+    .education {
+      background: var(--light);
+    }
+
+    .topic-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .topic-card {
+      background: var(--white);
+      padding: 24px;
+      border: 1px solid #e5eeea;
+      border-radius: 10px;
+    }
+
+    .topic-card h3 {
+      color: var(--navy);
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    .topic-card p {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .education-actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 32px;
+    }
+
+    .education-actions .button {
+      background: var(--green);
+      color: var(--white);
+    }
+
+    .education-actions .button:hover {
+      background: var(--navy);
     }
 
     .approach {
@@ -267,12 +332,23 @@
       }
 
       .focus-grid,
-      .approach-grid {
+      .approach-grid,
+      .topic-grid {
         grid-template-columns: 1fr;
       }
 
       section {
         padding: 60px 0;
+      }
+
+      .hero-actions {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .education-actions {
+        flex-direction: column;
+        align-items: flex-start;
       }
     }
   </style>
@@ -287,14 +363,14 @@
       </a>
 
       <nav aria-label="Main navigation">
-      <a href="index.html">Home</a>
-  <a href="about.html">About Us</a>
-  <a href="index.html#mission">Our Mission</a>
-  <a href="resources.html">Resources</a>
-  <a href="blog.html">Blog and Articles</a>
-  <a href="transparency.html">Transparency</a>      
-  <a href="contact.html">Contact</a>
-  <a href="privacy.html">Privacy Policy</a>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="index.html#mission">Our Mission</a>
+        <a href="resources.html">Resources</a>
+        <a href="blog.html">Blog and Articles</a>
+        <a href="transparency.html">Transparency</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy Policy</a>
       </nav>
     </div>
   </header>
@@ -314,7 +390,10 @@
           their personal information is used online.
         </p>
 
-        <a href="#about" class="button">Discover Our Mission</a>
+        <div class="hero-actions">
+          <a href="#about" class="button">Discover Our Mission</a>
+          <a href="resources.html" class="button-secondary">Explore Our Resources</a>
+        </div>
       </div>
     </section>
 
@@ -402,6 +481,84 @@
             </p>
           </article>
 
+        </div>
+      </div>
+    </section>
+
+    <section class="education" id="educational-topics">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Explore Our Educational Topics</h2>
+
+          <p>
+            We aim to make digital rights and responsible technology
+            easier to understand through accessible educational
+            information and public awareness content. Our developing
+            educational focus includes the following topics:
+          </p>
+        </div>
+
+        <div class="topic-grid">
+
+          <article class="topic-card">
+            <h3>Understanding Digital Rights</h3>
+            <p>
+              Learn about human rights in digital spaces, including
+              privacy, dignity, freedom of expression and respectful
+              participation online.
+            </p>
+          </article>
+
+          <article class="topic-card">
+            <h3>Personal Data and Privacy</h3>
+            <p>
+              Understand what personal data is, how websites and
+              online services may collect it, and why protecting
+              personal information matters.
+            </p>
+          </article>
+
+          <article class="topic-card">
+            <h3>Informed Consent Online</h3>
+            <p>
+              Explore how consent works in digital environments,
+              what privacy notices mean, and why people should
+              understand how their information is used.
+            </p>
+          </article>
+
+          <article class="topic-card">
+            <h3>Online Safety and Digital Literacy</h3>
+            <p>
+              Develop awareness of common online risks, responsible
+              internet use and practical ways to make more informed
+              decisions when using digital services.
+            </p>
+          </article>
+
+          <article class="topic-card">
+            <h3>Responsible Digital Communities</h3>
+            <p>
+              Understand the importance of inclusion, accessibility,
+              mutual respect and responsible participation in
+              online communities.
+            </p>
+          </article>
+
+          <article class="topic-card">
+            <h3>Ethical and Transparent Technology</h3>
+            <p>
+              Explore why transparency, accountability and ethical
+              practices matter in the development and use of
+              digital technologies.
+            </p>
+          </article>
+
+        </div>
+
+        <div class="education-actions">
+          <a href="resources.html" class="button">Explore Digital Rights Resources</a>
+          <a href="blog.html" class="button">Read Our Articles</a>
         </div>
       </div>
     </section>
